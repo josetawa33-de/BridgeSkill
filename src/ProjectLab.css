@@ -1,0 +1,604 @@
+
+/* ==========================================
+   BRIDGESKILL PROJECT LAB
+========================================== */
+
+.project-lab-page {
+  width: 100%;
+  padding-bottom: 35px;
+  color: #252840;
+}
+
+.project-lab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  margin-bottom: 26px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #f4efff, #eeeaff, #f8f6ff);
+  border: 1px solid #e8ddff;
+}
+
+.project-lab-eyebrow {
+  color: #7c3aed;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.project-lab-header h1 {
+  margin: 10px 0;
+  font-size: 34px;
+  color: #28243f;
+}
+
+.project-lab-header p {
+  max-width: 650px;
+  color: #6f7088;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.project-lab-header-icon {
+  width: 95px;
+  height: 95px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 24px;
+}
+
+.project-lab-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.project-lab-stat {
+  background: #ffffff;
+  border: 1px solid #ececf4;
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-lab-stat span {
+  color: #777b91;
+  font-size: 14px;
+}
+
+.project-lab-stat strong {
+  color: #28243f;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.project-lab-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.project-lab-section-heading h2 {
+  margin: 0 0 8px;
+  font-size: 23px;
+  color: #28243f;
+}
+
+.project-lab-section-heading p {
+  margin: 0;
+  color: #777b91;
+  font-size: 14px;
+}
+
+.project-lab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.project-lab-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #ececf4;
+  border-radius: 19px;
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-width: 0;
+}
+
+.project-lab-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(47, 35, 90, 0.08);
+}
+
+.project-lab-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.project-lab-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 16px;
+  background: #f1eaff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  flex-shrink: 0;
+}
+
+.project-lab-icon.large {
+  width: 72px;
+  height: 72px;
+  font-size: 35px;
+}
+
+.project-lab-status {
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.project-lab-status.completed {
+  background: #e8f8ee;
+  color: #21864b;
+}
+
+.project-lab-status.started {
+  background: #fff4df;
+  color: #a86c0b;
+}
+
+.project-lab-status.new {
+  background: #f1eff7;
+  color: #74708a;
+}
+
+.project-lab-category {
+  display: inline-block;
+  color: #7c3aed;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.project-lab-card h3 {
+  margin: 0 0 12px;
+  color: #28243f;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.project-lab-description {
+  color: #747991;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.project-lab-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: #777b91;
+  font-size: 12px;
+  padding: 14px 0;
+  border-top: 1px solid #f0eff5;
+  border-bottom: 1px solid #f0eff5;
+}
+
+.project-lab-mini-progress {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-lab-mini-bar {
+  height: 7px;
+  background: #eeeaf7;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.project-lab-mini-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #a78bfa);
+  border-radius: 30px;
+  transition: width 0.3s ease;
+}
+
+.project-lab-mini-progress span {
+  color: #777b91;
+  font-size: 12px;
+}
+
+.project-lab-open-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding: 14px 17px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 11px;
+  background: #6d28d9;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.project-lab-open-button:hover {
+  background: #5b21b6;
+}
+
+.project-lab-open-button span {
+  font-size: 20px;
+}
+
+.project-lab-bottom-note {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 28px;
+  padding: 20px;
+  background: #faf8ff;
+  border: 1px solid #e9e0ff;
+  border-radius: 15px;
+}
+
+.project-lab-bottom-note > span {
+  font-size: 24px;
+}
+
+.project-lab-bottom-note strong {
+  color: #42315d;
+  font-size: 14px;
+}
+
+.project-lab-bottom-note p {
+  color: #777b91;
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   PROJECT WORKSPACE
+========================================== */
+
+.project-lab-workspace {
+  width: 100%;
+}
+
+.project-lab-back-button {
+  border: none;
+  background: transparent;
+  color: #6d28d9;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 10px 0;
+  margin-bottom: 22px;
+}
+
+.project-lab-back-button:hover {
+  color: #4c1d95;
+}
+
+.project-lab-workspace-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding: 25px;
+  border: 1px solid #ece7f7;
+  background: #ffffff;
+  border-radius: 18px;
+}
+
+.project-lab-workspace-header h1 {
+  margin: 5px 0 8px;
+  font-size: 28px;
+  color: #28243f;
+}
+
+.project-lab-workspace-header p {
+  color: #777b91;
+  margin: 0;
+  font-size: 14px;
+}
+
+.project-lab-scenario,
+.project-lab-objectives,
+.project-lab-tasks,
+.project-lab-editor {
+  background: #ffffff;
+  border: 1px solid #ececf4;
+  border-radius: 17px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.project-lab-scenario {
+  background: #faf8ff;
+  border-color: #e9e0ff;
+}
+
+.project-lab-scenario h2,
+.project-lab-objectives h2,
+.project-lab-tasks h2,
+.project-lab-editor h2 {
+  color: #28243f;
+  font-size: 19px;
+  margin: 0 0 15px;
+}
+
+.project-lab-scenario p {
+  color: #666b83;
+  line-height: 1.85;
+  margin: 0;
+  font-size: 14px;
+}
+
+.project-lab-objectives ul,
+.project-lab-tasks ol {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.project-lab-objectives li,
+.project-lab-tasks li {
+  color: #666b83;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.project-lab-objectives li:last-child,
+.project-lab-tasks li:last-child {
+  margin-bottom: 0;
+}
+
+.project-lab-editor-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.project-lab-editor-heading h2 {
+  margin-bottom: 7px;
+}
+
+.project-lab-editor-heading p {
+  color: #777b91;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.project-lab-save-indicator {
+  background: #e9f8ef;
+  color: #24844c;
+  border-radius: 30px;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.project-lab-textarea {
+  width: 100%;
+  min-height: 360px;
+  resize: vertical;
+  border: 1px solid #e4e1ee;
+  border-radius: 13px;
+  padding: 18px;
+  background: #fcfbff;
+  color: #36334a;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.9;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.project-lab-textarea:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+.project-lab-textarea::placeholder {
+  color: #aaa6ba;
+}
+
+.project-lab-editor-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.project-lab-editor-footer > span {
+  color: #777b91;
+  font-size: 12px;
+}
+
+.project-lab-editor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-lab-editor-actions button {
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-lab-reset-button {
+  background: #f2eff7;
+  color: #69617e;
+  border: 1px solid #e7e2f0;
+}
+
+.project-lab-reset-button:hover {
+  background: #e8e2f2;
+}
+
+.project-lab-save-button {
+  background: #ffffff;
+  color: #6d28d9;
+  border: 1px solid #d9c8ff;
+}
+
+.project-lab-save-button:hover {
+  background: #f6f0ff;
+}
+
+.project-lab-submit-button {
+  background: #6d28d9;
+  color: white;
+  border: 1px solid #6d28d9;
+}
+
+.project-lab-submit-button:hover {
+  background: #5b21b6;
+}
+
+.project-lab-completed-message {
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #c9efd7;
+  background: #ecfdf3;
+  color: #197341;
+  font-weight: 700;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+  .project-lab-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .project-lab-header {
+    padding: 22px;
+  }
+
+  .project-lab-header h1 {
+    font-size: 27px;
+  }
+
+  .project-lab-header-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 34px;
+  }
+
+  .project-lab-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .project-lab-stat {
+    padding: 17px;
+  }
+
+  .project-lab-stat strong {
+    font-size: 25px;
+  }
+
+  .project-lab-card {
+    padding: 19px;
+  }
+
+  .project-lab-workspace-header {
+    align-items: flex-start;
+    padding: 19px;
+  }
+
+  .project-lab-workspace-header h1 {
+    font-size: 22px;
+  }
+
+  .project-lab-scenario,
+  .project-lab-objectives,
+  .project-lab-tasks,
+  .project-lab-editor {
+    padding: 19px;
+  }
+
+  .project-lab-editor-heading {
+    flex-direction: column;
+  }
+
+  .project-lab-editor-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-lab-editor-actions {
+    flex-direction: column;
+  }
+
+  .project-lab-editor-actions button {
+    width: 100%;
+  }
+
+  .project-lab-textarea {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 450px) {
+  .project-lab-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .project-lab-header-icon {
+    display: none;
+  }
+
+  .project-lab-card-top {
+    align-items: flex-start;
+  }
+
+  .project-lab-status {
+    font-size: 10px;
+  }
+}

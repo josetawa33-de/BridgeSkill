@@ -1,0 +1,272 @@
+
+/* BRIDGESKILL ACADEMY */
+
+.academy-page {
+  width: 100%;
+  padding-bottom: 30px;
+}
+
+.academy-header {
+  margin-bottom: 28px;
+}
+
+.academy-header h2 {
+  font-size: 30px;
+  color: #20243a;
+  margin: 8px 0;
+}
+
+.academy-header p {
+  color: #747991;
+  line-height: 1.7;
+}
+
+.academy-label {
+  color: #7c3aed;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.academy-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.academy-overview-card {
+  background: white;
+  border: 1px solid #ececf4;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.academy-overview-card h3 {
+  font-size: 28px;
+  margin-bottom: 6px;
+  color: #252840;
+}
+
+.academy-overview-card p {
+  color: #777b91;
+  font-size: 14px;
+}
+
+.academy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.academy-card {
+  background: white;
+  border: 1px solid #ececf4;
+  border-radius: 18px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.academy-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(40, 30, 80, 0.08);
+}
+
+.academy-card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1eaff;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.academy-card h3 {
+  font-size: 19px;
+  margin: 12px 0;
+  color: #252840;
+}
+
+.academy-card p {
+  color: #747991;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.academy-card button,
+.academy-button {
+  margin-top: 18px;
+  background: #6d28d9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.academy-card button:hover,
+.academy-button:hover {
+  background: #5b21b6;
+}
+
+.academy-progress {
+  margin: 18px 0;
+}
+
+.academy-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #eeeaf7;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.academy-progress-fill {
+  height: 100%;
+  background: #7c3aed;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.academy-lesson {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #ececf4;
+}
+
+.academy-lesson h2 {
+  color: #252840;
+  margin: 15px 0;
+}
+
+.academy-lesson-content {
+  color: #555b73;
+  line-height: 1.9;
+  font-size: 16px;
+  margin: 20px 0;
+}
+
+.academy-lesson-content p {
+  margin-bottom: 15px;
+}
+
+.academy-quiz {
+  margin-top: 28px;
+  padding: 22px;
+  border-radius: 15px;
+  background: #f8f6ff;
+  border: 1px solid #e9ddff;
+}
+
+.academy-quiz h3 {
+  margin-bottom: 15px;
+  color: #34234e;
+}
+
+.academy-quiz-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 14px;
+  margin: 10px 0;
+  background: white;
+  border: 1px solid #ddd6ee;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #36334a;
+}
+
+.academy-quiz-option:hover {
+  border-color: #7c3aed;
+  background: #fdfcff;
+}
+
+.academy-quiz-option.selected {
+  border: 2px solid #7c3aed;
+  background: #eee7ff;
+}
+
+.academy-feedback {
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+.academy-feedback.correct {
+  background: #e9f9ef;
+  color: #176a39;
+}
+
+.academy-feedback.incorrect {
+  background: #fff0ed;
+  color: #a33b29;
+}
+
+.academy-lesson-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.academy-lesson-navigation button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.academy-back-button {
+  background: #eeeaf7;
+  color: #4b3b67;
+}
+
+.academy-next-button {
+  background: #6d28d9;
+  color: white;
+}
+
+.academy-empty {
+  padding: 30px;
+  text-align: center;
+  color: #777b91;
+}
+
+@media (max-width: 900px) {
+  .academy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academy-overview {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .academy-header h2 {
+    font-size: 24px;
+  }
+
+  .academy-card {
+    padding: 18px;
+  }
+
+  .academy-lesson {
+    padding: 18px;
+  }
+
+  .academy-lesson-navigation {
+    flex-direction: column;
+  }
+
+  .academy-lesson-navigation button {
+    width: 100%;
+  }
+}
